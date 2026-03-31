@@ -1,3 +1,5 @@
+import dns from "dns";
+dns.setDefaultResultOrder("ipv4first");
 import mongoose from "mongoose";
 
 const connectDb = async () => {

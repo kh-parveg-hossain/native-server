@@ -4,7 +4,8 @@ import dotenv from "dotenv";
 import connectDb from "./utils/db.js";
 import cloudinary from "cloudinary";
 import cors from "cors";
-
+import dns from "dns";
+dns.setServers(["1.1.1.1", "8.8.8.8"]);
 dotenv.config();
 
 await connectDb();
